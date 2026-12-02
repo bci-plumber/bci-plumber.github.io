@@ -2,7 +2,7 @@
 permalink: /
 title: ""
 excerpt: ""
-description: "Xinyu (Catherine) Tian — senior undergraduate at Tsinghua University, Zhili College, and visiting student at UC San Diego. Does model attention look where people look?"
+description: "Xinyu (Catherine) Tian — senior undergraduate at Tsinghua University, Zhili College, and visiting student at UC San Diego. Benchmarking and mechanistic interpretability of vision-language models."
 author_profile: false
 redirect_from: 
   - /about/
@@ -15,11 +15,11 @@ redirect_from:
   <div class="hero__side">
     <h1 class="hero__name">Xinyu (Catherine) Tian</h1>
     <img class="hero__portrait" src="images/profile.jpg" alt="Xinyu (Catherine) Tian">
-    <p class="hero__meta">San Diego, CA &middot; <a href="mailto:xit026@ucsd.edu">xit026@ucsd.edu</a> &middot; <a href="files/CV_Xinyu_Tian.pdf">CV (PDF)</a></p>
+    <p class="hero__meta"><a href="mailto:tianxy23@mails.tsinghua.edu.cn">tianxy23@mails.tsinghua.edu.cn</a> &middot; <a href="files/Xinyu_Tian_CV.pdf">CV (PDF)</a> &middot; <a href="files/Xinyu_Tian_SOP.pdf">Statement of Purpose (PDF)</a></p>
   </div>
   <div class="hero__bio">
-    <p>I am a senior undergraduate from <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, <a href="https://www.zlc.tsinghua.edu.cn/EN/en.htm">Zhili College</a>. Currently I'm a visiting student at <a href="https://ucsd.edu/">UCSD</a>. Prior to this, I worked as a research intern under Xiaorong Gao and Bo Hong on non-invasive and invasive <strong>brain-computer interfaces</strong>.</p>
-    <p>I also spent a happy spring as a research intern at <a href="https://www.kch.nhs.uk/">King's College Hospital</a> supervised by Antonio Valent&iacute;n in 2026, working on neuromodulation in epilepsy. Those years were spent reading signals out of <strong>a brain that does not explain itself</strong>; I now work on models that, in principle, <strong>can be opened up and manoeuvred</strong>.</p>
+    <p>I am a senior undergraduate from <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, <a href="https://www.zlc.tsinghua.edu.cn/EN/en.htm">Zhili College</a>, and currently a visiting student at <a href="https://ucsd.edu/">UCSD</a>. Prior to this, I worked as a research intern under Xiaorong Gao and Bo Hong on non-invasive and invasive <strong>brain-computer interfaces</strong>, and spent a happy spring in 2026 at <a href="https://www.kch.nhs.uk/">King's College Hospital</a> supervised by Antonio Valent&iacute;n working on neuromodulation in epilepsy.</p>
+    <p>Earlier, I studied the human brain, an intrinsically <strong>black-box intelligence that does not explain itself</strong>. Now, I benchmark and mechanistically interpret vision-language models, intelligence systems that <strong>can be opened up and intervened on</strong>. My work moves from decoding neural signals into intentions to decoding hidden layers into concepts, and from steering neural activity with neuromodulation to steering model behavior with activation vectors.</p>
   </div>
 </div>
 
@@ -27,15 +27,16 @@ redirect_from:
 
 **[GazeAgent: VLM-Guided Implicit Gaze Calibration from Egocentric Multimodal Behavior for AI Glasses](https://arxiv.org/abs/2610.24364)**  
 Yuhong Zhang, Khanh An Nguyen, **Xinyu Tian**, KungYi Chang, Abraham Padua, Yuchen Xu, Ying Choon Wu, Gert Cauwenberghs, Tzyy-Ping Jung  
-Under review at ACM CHI &middot; [arXiv:2610.24364](https://arxiv.org/abs/2610.24364)
+Preprint &middot; [arXiv:2610.24364](https://arxiv.org/abs/2610.24364)
 
 # 🔬 Research Projects
 
 ## Egocentric Gaze and Vision–Language Models
 
-**Causal Alignment of Human Gaze and Vision–Language Model Attention** · UC San Diego · 2026 · *group leader*
-- Tested whether human fixation causally drives model attention in [LLaVA](https://llava-vl.github.io/) and [Qwen2-VL](https://github.com/QwenLM/Qwen2-VL), patching activations at gaze-peak tokens against ground-truth fixations from the [VQA-MHUG](https://aclanthology.org/2021.conll-1.3/) corpus
-- Ablating gaze-peak tokens produced a significantly larger effect than matched random ablation (preliminary; *p* < 0.01, N = 120); the result is being re-run at higher power
+**Causal Alignment of Human Gaze and Vision–Language Model Attention** · UC San Diego · 2026.07 – present · *group leader*
+- Used human fixations as a causal probe in [LLaVA](https://llava-vl.github.io/) and [Qwen2-VL](https://github.com/QwenLM/Qwen2-VL), separating *sufficiency* from *necessity* against ground-truth gaze from the [VQA-MHUG](https://aclanthology.org/2021.conll-1.3/) corpus
+- **Sufficiency**: patching activations at gaze-peak image tokens recovered task accuracy, and ablating them hurt accuracy more than matched random ablation (preliminary; *p* < 0.01, N = 120; being re-run at higher power)
+- **Necessity**: a grid search across visual tokens found the highest-impact activations *do not* sit at the gaze peak — human fixation marks a real causal site, but the primary decision signal lies elsewhere, a mismatch that benchmark accuracy hides
 - Implemented in [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens), following the [ARENA 3.0](https://www.arena.education/) mechanistic-interpretability methodology
 
 **Deriving Pseudo-Calibration Targets from Precise Visual Attention** · UC San Diego, Jung Lab · 2026.04 – 2026.09 · *part of GazeAgent (third author)*
@@ -67,7 +68,7 @@ Under review at ACM CHI &middot; [arXiv:2610.24364](https://arxiv.org/abs/2610.2
 - Across the five clinical recordings available, tuned detection caught every artifact with under 5% false positives and cut review time by roughly 80% (approximate figures on a small sample)
 - Deliberately rule-based rather than learned, so a clinician can predict and audit its behaviour
 
-**Stereo Vision-Based ARAT Automation as Paralysis Rehabilitation Benchmark** · Tsinghua University, Hong Lab · 2025.08 – present · *group leader*  
+**Stereo Vision-Based ARAT Automation as Paralysis Rehabilitation Benchmark** · Tsinghua University, Hong Lab · 2025.08 – 2025.12 · *group leader*  
 *Part of EBR, a minimally invasive BCI rehabilitation system funded as a key project by the Tsinghua Innovative Research Commission*
 - Designed the system architecture for scoring the Action Research Arm Test from stereo camera video, combining binocular stereo vision with CAD-based 6D pose estimation; implementation is ongoing
 - Proposed tensor decomposition for dimensionality reduction in motor-imagery decoding
@@ -75,12 +76,10 @@ Under review at ACM CHI &middot; [arXiv:2610.24364](https://arxiv.org/abs/2610.2
 
 # 📖 Educations
 
-- *2023.09 – 2027.06 (expected)*, B.S., [Zhili College](https://www.zlc.tsinghua.edu.cn/EN/en.htm), [Tsinghua University](https://www.tsinghua.edu.cn/en/), Beijing — Advisors: Prof. Xiaorong Gao and Prof. Bo Hong
-- Visiting Student, [University of California San Diego](https://ucsd.edu/)
+- *2023.09 – 2027.06 (expected)*, B.S. in Biology, [Zhili College](https://www.zlc.tsinghua.edu.cn/EN/en.htm), [Tsinghua University](https://www.tsinghua.edu.cn/en/), Beijing — GPA 3.9/4.0 · rank 3/35 · Advisors: Prof. Xiaorong Gao and Prof. Bo Hong
+- *2026.06 – 2026.12*, Visiting Student, Swartz Center for Computational Neuroscience, [University of California San Diego](https://ucsd.edu/) — Advisor: Prof. Tzyy-Ping Jung
+- *2026.01 – 2026.03*, Visiting Student, Institute of Psychiatry, Psychology & Neuroscience, [King's College London](https://www.kcl.ac.uk/ioppn) — Advisor: Dr. Antonio Valent&iacute;n
 
-# 💻 Internships
-
-- *2026.01.11 – 2026.03.11*, Research Intern, Antonio Valentín's Lab (neuromodulation in epilepsy), [King's College Hospital](https://www.kch.nhs.uk/), London, UK
 
 # 💬 Talks and Seminars
 
